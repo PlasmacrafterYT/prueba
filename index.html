@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Conecta Empleo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Barra superior para cambiar de pantalla -->
+  <header class="barra-arriba">
+    <div class="marca">ConectaEmpleo</div>
+    <nav class="menu-pantallas">
+      <button class="btn-menu activo" onclick="mostrarPantalla('p1', this)">1. Estudiantes y egresados</button>
+      <button class="btn-menu" onclick="mostrarPantalla('p2', this)">2. Profesionales</button>
+      <button class="btn-menu" onclick="mostrarPantalla('p3', this)">3. Acceso inclusivo</button>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+
+    <!-- PANTALLA 1: Estudiantes y egresados -->
+    <section id="p1" class="pantalla visible">
+      <h1>Oportunidades para ti</h1>
+      <p class="bajada">Hola, Ana. Ofertas según tu perfil de Administración.</p>
+
+      <div class="dos-columnas">
+        <div>
+          <div class="caja">
+            <label><strong>Buscar oportunidades</strong></label>
+            <input type="text" class="campo-texto" placeholder="Ej.: prácticas, marketing, datos">
+            <div class="fila-chips">
+              <span class="chip activo">Prácticas</span>
+              <span class="chip">Remoto</span>
+              <span class="chip">Híbrido</span>
+              <span class="chip">Lima</span>
+            </div>
+          </div>
+
+          <div class="caja borde-azul">
+            <span class="etiqueta-ia">Sugerencia de IA</span>
+            <p><strong>¿Por qué te mostramos esto?</strong> Ordenamos según los criterios que elijas.</p>
+            <div class="fila-chips">
+              <span class="chip activo">Formación</span>
+              <span class="chip activo">Experiencia</span>
+              <span class="chip">Salario</span>
+              <span class="chip">Ubicación</span>
+            </div>
+          </div>
+
+          <div class="caja">
+            <div class="cabecera-oferta">
+              <h2>Analista Junior de Datos</h2>
+              <span class="etiqueta-azul">78% compatible</span>
+            </div>
+            <p class="dato">Andina Analytics · S/ 2,800 · Cierra el 28 dic</p>
+            <p><strong>Cumples 2 de 3 requisitos:</strong></p>
+            <ul class="lista">
+              <li>✓ Administración o carrera afín</li>
+              <li>✓ Excel avanzado</li>
+              <li>Falta: SQL básico (deseable)</li>
+            </ul>
+            <div class="fila-botones">
+              <button class="btn-borde">Guardar y recordar</button>
+              <button class="btn-principal">Postular con mi perfil</button>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="caja">
+            <h3>Guardadas con recordatorio</h3>
+            <p class="dato">Aún no guardas ofertas. Usa «Guardar y recordar».</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PANTALLA 2: Profesionales y cambio de sector -->
+    <section id="p2" class="pantalla">
+      <h1>Compara y decide con claridad</h1>
+      <p class="bajada">Revisa las diferencias entre tus oportunidades guardadas.</p>
+
+      <div class="caja">
+        <h2>Comparador de oportunidades</h2>
+        <div class="fila-chips">
+          <span>Priorizo:</span>
+          <span class="chip activo">Remuneración</span>
+          <span class="chip">Modalidad</span>
+          <span class="chip">Crecimiento</span>
+          <span class="chip">Compatibilidad</span>
+        </div>
+
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th>Criterio</th>
+              <th>Product Owner <br><small>FinTech Nube ★ Mejor opción</small></th>
+              <th>Analista Comercial Sr. <br><small>Grupo Nova</small></th>
+              <th>Coordinador de Proyectos <br><small>Constructora Alba</small></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Remuneración</strong></td>
+              <td><strong>S/ 6,000</strong></td>
+              <td>S/ 5,200</td>
+              <td>S/ 4,800</td>
+            </tr>
+            <tr>
+              <td><strong>Modalidad</strong></td>
+              <td>Remoto</td>
+              <td>Híbrido</td>
+              <td>Presencial</td>
+            </tr>
+            <tr>
+              <td><strong>Ubicación</strong></td>
+              <td>Remoto (Perú)</td>
+              <td>Miraflores</td>
+              <td>San Borja</td>
+            </tr>
+            <tr>
+              <td><strong>Beneficios</strong></td>
+              <td>Horario flexible, seguro</td>
+              <td>Salud, bono anual</td>
+              <td>EPS, movilidad</td>
+            </tr>
+            <tr>
+              <td><strong>Crecimiento</strong></td>
+              <td>Mentoría y plan de carrera</td>
+              <td>Jefatura en 18 meses</td>
+              <td>Capacitación interna</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="dos-columnas">
+        <div class="caja borde-azul">
+          <span class="etiqueta-ia">Sugerencia de IA</span>
+          <h2>Explorar otros sectores</h2>
+          <p class="dato">Habilidades activas para sugerirte sectores:</p>
+          <div class="fila-chips">
+            <span class="chip activo">Gestión de proyectos</span>
+            <span class="chip activo">Excel avanzado</span>
+            <span class="chip">Negociación</span>
+          </div>
+          <p class="espacio-arriba"><strong>Tecnología (producto y proyectos) — 67% afín</strong></p>
+          <button class="btn-principal espacio-arriba">+ Agregar a mi ruta</button>
+        </div>
+
+        <aside class="caja">
+          <h3>Mi ruta de desarrollo</h3>
+          <p class="dato">Aquí verás cursos, certificaciones o mentorías para el sector que elijas.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PANTALLA 3: Acceso inclusivo -->
+    <section id="p3" class="pantalla">
+      <h1>Mis postulaciones</h1>
+      <p class="bajada">Revisa el estado de tus postulaciones de forma simple.</p>
+
+      <div class="caja fila-botones">
+        <strong>Ver mejor:</strong>
+        <button class="btn-borde">A−</button>
+        <button class="btn-borde">A+</button>
+        <button class="btn-borde">Alto contraste</button>
+        <button class="btn-principal">Leer esta página</button>
+      </div>
+
+      <div class="dos-columnas">
+        <div>
+          <div class="caja">
+            <h2>Analista Junior de Datos · Andina Analytics</h2>
+            <p class="dato">Paso actual: <strong>2. En revisión</strong> (1. Enviada → <strong>2. En revisión</strong> → 3. Entrevista → 4. Resultado)</p>
+            <p>La empresa responderá antes del 18 de diciembre. No necesitas hacer nada más.</p>
+            <button class="btn-borde espacio-arriba">Escuchar</button>
+          </div>
+
+          <div class="caja borde-azul">
+            <span class="etiqueta-ia">Asistente de voz · simulación</span>
+            <h2>Pregunta con tu voz o escribe</h2>
+            <p class="dato">Solo escucha cuando presionas el micrófono. Tú decides cuándo apagarlo.</p>
+            <button class="btn-principal">🎙️ Hablar ahora</button>
+          </div>
+        </div>
+
+        <aside>
+          <div class="caja">
+            <h3>¿Qué significa?</h3>
+            <p><strong>Requisito indispensable:</strong> Algo obligatorio para que revisen tu postulación.</p>
+            <p><strong>Modalidad híbrida:</strong> Parte desde casa y parte en oficina.</p>
+          </div>
+
+          <div class="caja">
+            <h3>Mi privacidad</h3>
+            <p><input type="checkbox"> Empresas pueden ver mi CV</p>
+            <p><input type="checkbox"> Mostrar documentos académicos</p>
+            <p class="dato">Ahora nadie ve tu CV ni tus documentos.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Script solo para cambiar entre las 3 pantallas -->
+  <script>
+    function mostrarPantalla(idPantalla, botonPresionado) {
+      const pantallas = document.querySelectorAll('.pantalla');
+      pantallas.forEach(p => p.classList.remove('visible'));
+
+      const botones = document.querySelectorAll('.btn-menu');
+      botones.forEach(b => b.classList.remove('activo'));
+
+      document.getElementById(idPantalla).classList.add('visible');
+      botonPresionado.classList.add('activo');
+    }
+  </script>
+
+</body>
+</html>
